@@ -2,7 +2,7 @@
 
 ### Hi, I'm Phoebe
 
-👩‍💻 Full-Stack Developer based in Vancouver
+👩‍💻 Full-Stack Developer based in Brno, Czechia
 
 ### Languages and Tools
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
